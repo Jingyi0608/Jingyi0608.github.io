@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jingyi Cheng | Personal Homepage</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: #faf7f1;
+      color: #292722;
+      font: 16px/1.65 system-ui, sans-serif;
+    }
+
+    header, main {
+      width: min(880px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 24px;
+      padding: 20px 0;
+      border-bottom: 1px solid #dbd2c3;
+    }
+
+    nav { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+    a { color: #48604a; text-underline-offset: 4px; }
+    a:focus-visible { outline: 2px solid #48604a; outline-offset: 4px; }
+
+    .intro {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 0.82fr);
+      align-items: center;
+      gap: 36px;
+      padding: 42px 0;
+    }
+
+    h1, h2, h3 { line-height: 1.2; }
+    h1 {
+      font: bold clamp(2.5rem, 6vw, 4rem)/1.05 Georgia, serif;
+      margin: 0 0 18px;
+    }
+    h2 { font-size: 1.4rem; margin: 0 0 12px; }
+
+    figure { margin: 0; }
+    figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 14px;
+    }
+    figcaption {
+      margin-top: 8px;
+      color: #61584c;
+      font-size: 0.9rem;
+    }
+
+    #projects {
+      padding: 28px 0 48px;
+      border-top: 1px solid #dbd2c3;
+    }
+    .project-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 20px;
+    }
+    article {
+      padding: 18px;
+      border: 1px solid #dbd2c3;
+      border-radius: 12px;
+      background: #fffdf9;
+    }
+    article h3 { margin: 0 0 8px; font-size: 1.05rem; }
+    article p { margin: 0; }
+
+    @media (max-width: 660px) {
+      .intro, .project-list { grid-template-columns: 1fr; }
+      .intro { gap: 20px; padding: 30px 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>Jingyi Cheng</strong>
+    <nav aria-label="Main navigation">
+      <a href="#about">About Me</a>
+      <a href="#projects">Coursework Projects</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about" class="intro">
+      <div>
+        <h1>Hi, I’m Jingyi.</h1>
+        <h2>About Me</h2>
+        <p>
+          A good novel and a new dessert spot are two of my favourite finds.
+          I read across genres and am trying to make exercise a regular
+          part of my week.
+        </p>
+        <p>
+          As a casual pop culture observer, I sometimes find the comment
+          section more entertaining than the headlines.
+        </p>
+        <p>
+          Lately, I’ve been finding my feet in research. I’m learning to
+          sit with uncertainty and figure out which questions I genuinely
+          enjoy exploring.
+        </p>
+      </div>
+      <figure>
+        <img src="favorite-sandwich.jpg"
+             alt="A toasted sandwich filled with meat, tomatoes, and greens">
+        <figcaption>A sandwich worth going back for.</figcaption>
+      </figure>
+    </section>
+
+    <section id="projects">
+      <h2>Coursework Projects</h2>
+      <p>
+        CSI205TC: Networking and Distributed Computing covers how
+        computers communicate over networks and how frameworks such as
+        Hadoop and Spark process data.
+      </p>
+
+      <div class="project-list">
+        <article>
+          <h3>Word Count with Hadoop and Spark</h3>
+          <p>I implemented word count in both frameworks and compared their
+             results and runtimes on two input sizes.</p>
+        </article>
+        <article>
+          <h3>Gesture Classification with Spark MLlib</h3>
+          <p>I trained a random forest to classify four types of gestures
+             and evaluated it on the supplied test set.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
